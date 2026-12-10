@@ -12,7 +12,7 @@
 | **网盘备用** | [pan.quark.cn/s/b6ca6483db47](https://pan.quark.cn/s/b6ca6483db47) |
 
 包里是 `GTA6启动器.exe` + `app\`（darner.exe 与各 SDK）+ `larp\`（引擎与版本备份），
-解压后约 568MB。**不含游戏本体**，需自备《GTA6 增强版》。
+解压后约 568MB。**不含游戏本体**，需自备《GTA6 》。
 
 ## 怎么用
 
